@@ -1,0 +1,249 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+
+    background-image: url(images/bg-mobile-light.jpg);
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    background-color: hsl(0, 0%, 98%);
+    
+    font-family: 'Josefin Sans', sans-serif;
+
+    padding: 2rem;
+    font-size: 18px;
+}
+
+h1 {
+    text-transform: uppercase;
+    letter-spacing: 10px;
+    color: white;
+    
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.wrapper {
+    width: 100%;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.input-box {
+    width: 100%;
+    margin-bottom: 1.5rem;
+    background-color: white;
+    position: relative;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.todo {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid hsl(234, 39%, 85%);
+}
+
+.todo .todo-text {
+    padding-right: 0;
+    flex-grow: 1;
+    padding-left: 10px;
+    color: hsl(235, 19%, 35%);
+    transition: 200ms ease;
+}
+
+.todo-input {
+    width: 100%;
+    height: 50px;
+    padding: 20px 20px 20px 50px;
+    font-family: inherit;
+    font-size: 18px;
+    border: none;
+}
+
+.todo-input:focus{
+    outline: none;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    height: 20px;
+    width: 20px;
+}
+
+.custom-checkbox {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: 200ms ease;
+}
+
+.todo-text,
+.info,
+.menu,
+.icon-moon,
+.delete-btn,
+.custom-checkbox,
+.custom-checkbox-1 {
+    cursor: pointer;
+}
+
+.custom-checkbox,
+.custom-checkbox-1 {
+    border: 1px solid hsl(234, 39%, 85%);
+    min-height: 20px;
+    min-width: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+input[type="checkbox"]:checked ~ .custom-checkbox{
+    background: linear-gradient(to bottom,
+        hsl(192, 100%, 67%),
+        hsl(280, 87%, 65%)
+    );
+    
+}
+
+input[type="checkbox"]:checked ~ .custom-checkbox-1{
+    background: linear-gradient(to bottom,
+        hsl(192, 100%, 67%),
+        hsl(280, 87%, 65%)
+    );
+    
+}
+
+input[type="checkbox"]:checked ~ .todo-text {
+    text-decoration: line-through;
+    color: hsl(234, 39%, 85%);
+}
+
+body.dark input[type="checkbox"]:checked ~ .todo-text {
+    color: hsl(236, 9%, 61%);
+}
+
+
+input[type="checkbox"]{
+    display: none;
+}
+
+.info {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: hsl(236, 9%, 61%);
+}
+
+.menu {
+    width: 100%;
+    background-color: white;
+    padding: 20px;
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    color: hsl(236, 9%, 61%);
+}
+
+.menu-desktop {
+    display: none;
+}
+
+.active-section{
+    padding: 0 10px;
+}
+.active-filter {
+    color: hsl(220, 98%, 61%);
+}
+
+.all-section:hover,
+.active-section:hover,
+.completed-section:hover,
+.clear-Completed:hover{
+    color: hsl(235, 19%, 35%);
+}
+
+.drag-drop {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+body.dark{
+    background-image: url(images/bg-mobile-dark.jpg);
+    background-color: hsl(235, 21%, 11%);
+}
+
+body.dark .wrapper {
+    background-color: hsl(235, 24%, 19%);
+}
+
+body.dark .todo-input {
+    background-color: hsl(235, 24%, 19%);
+}
+
+body.dark .info {
+    background-color: hsl(235, 24%, 19%);
+}
+
+body.dark .menu {
+    background-color: hsl(235, 24%, 19%);
+}
+
+body.dark .drag-drop{
+    color: hsl(236, 9%, 61%);
+}
+
+body.dark .active-section:hover,
+body.dark .completed-section:hover,
+body.dark .clear-Completed:hover,
+body.dark .todo-text,
+body.dark .todo-input{
+    color: hsl(236, 33%, 92%);
+}
+
+@media(min-width:768px){
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url(images/bg-desktop-light.jpg);
+    }
+    body.dark{
+        background-image: url(images/bg-desktop-dark.jpg);
+    }
+    .card{
+        min-width: 600px;
+    }
+    .menu {
+        display: none;
+    }
+    .menu-desktop {
+        display: block;
+        padding-left: 55px;
+    }
+    .clear-Completed {
+        margin-left: 0;
+    }
+}

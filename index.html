@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | Todo app</title>
+  <script src="script.js" defer></script>
+
+</head>
+<body>
+  <main class="card">
+  <div class="header">
+    <h1>Todo</h1>
+    <img class="icon-moon" src="images/icon-moon.svg" alt="icon-moon">
+  </div>
+  
+   <form class="input-box">
+      <input type="checkbox" id="todo-add">
+      <label class="custom-checkbox" for="todo-add">
+        <img src="images/icon-check.svg" alt="icon-check">
+      </label>
+      <input class="todo-input" type="text" placeholder="Create a new todo..." autocomplete="off" >
+    </form>
+
+  <div class="wrapper">
+
+    <ul class="todo-list">
+      <!-- <li class="todo">
+        <input type="checkbox" id="todo-1">
+        <label class="custom-checkbox-1" for="todo-1">
+          <img src="images/icon-check.svg" alt="icon-check">
+        </label>
+
+        <label class="todo-text" for="todo-1"></label>
+        <button class="delete-btn"><img src="images/icon-cross.svg" alt="icon-cross"></button>
+      </li> -->
+    </ul>
+
+    <div class="info">
+       <p class="items">
+        <span class="num-of-items"></span>
+        <span class="item-text">items left</span>
+      </p>
+
+        <div class="menu-desktop">
+          <p>
+            <span class="all-section active-filter">All</span>
+            <span class="active-section active-filter">Active</span>
+            <span class="completed-section active-filter">Completed</span>
+          </p>
+        </div>
+
+      <p class="clear-Completed">
+        Clear Completed
+      </p>
+    </div>
+
+  </div>
+
+  <div class="menu">
+      <p>
+        <span class="all-section active-filter">All</span>
+        <span class="active-section active-filter">Active</span>
+        <span class="completed-section active-filter">Completed</span>
+      </p>
+  </div>
+
+  <div class="drag-drop">
+    Drag and drop to reorder list
+  </div>
+
+</main>
+</body>
+</html>
